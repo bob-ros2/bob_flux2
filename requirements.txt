@@ -1,0 +1,8 @@
+torch
+diffusers
+transformers
+bitsandbytes
+numpy
+opencv-python-headless
+accelerate
+Pillow
