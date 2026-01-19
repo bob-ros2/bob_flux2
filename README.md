@@ -18,7 +18,7 @@ Navigate to your ROS 2 workspace `src` directory and clone the package:
 
 ```bash
 cd ~/ros2_ws/src
-git clone git@github.com:bob-ros2/bob_flux2.git
+git clone https://github.com/bob-ros2/bob_flux2.git
 ```
 
 ### 2. Install Dependencies
