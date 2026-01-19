@@ -45,17 +45,17 @@ source install/setup.bash
 
 ## Parameters
 
-| Parameter | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `repo_id` | string | `diffusers/FLUX.2-dev-bnb-4bit` | The Hugging Face repository ID. |
-| `model_dir` | string | `./models` | Directory to cache models. |
-| `device` | string | `cuda:0` | Torch device to use (e.g., `cuda:0` or `cpu`). |
-| `prompt` | string | `''` | Initial prompt to run at startup. |
-| `input_image` | string | `''` | Path or URL to an input image for ITTI. |
-| `once` | bool | `false` | If `true`, the node exits after one generation. |
-| `image_path` | string | `''` | Save path. Ends with `auto` for autogeneration. |
-| `seed` | int | `-1` | Seed for generation (`-1` for random). |
-| `image_counter_start` | int | `1` | Starting value for the filename counter. |
+| Parameter | Type | Default | Env Variable | Description |
+| :--- | :--- | :--- | :--- | :--- |
+| `repo_id` | string | `diffusers/FLUX.2-dev-bnb-4bit` | `FLUX2_REPO_ID` | The Hugging Face repository ID. |
+| `model_dir` | string | `./models` | `FLUX2_MODEL_DIR` | Directory to cache models. |
+| `device` | string | `cuda:0` | `FLUX2_DEVICE` | Torch device to use (e.g., `cuda:0` or `cpu`). |
+| `prompt` | string | `''` | `FLUX2_PROMPT` | Initial prompt to run at startup. |
+| `input_image` | string | `''` | `FLUX2_INPUT_IMAGE` | Path or URL to an input image for ITTI. |
+| `once` | bool | `false` | `FLUX2_ONCE` | If `true`, the node exits after one generation. |
+| `image_path` | string | `''` | `FLUX2_IMAGE_PATH` | Save path. Ends with `auto` for autogeneration. |
+| `seed` | int | `-1` | `FLUX2_SEED` | Seed for generation (`-1` for random). |
+| `image_counter_start` | int | `1` | `FLUX2_IMAGE_COUNTER_START` | Starting value for the filename counter. |
 
 ## Topics
 
